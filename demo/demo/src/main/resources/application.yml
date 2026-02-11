@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demo
+
+jwt:
+  secret: supersecretkeysupersecretkey123456
+
+server:
+  port: 8095
